@@ -1,0 +1,93 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "beef1_cooked"
+    },
+    {
+      "id": 1,
+      "name": "beef1_medium"
+    },
+    {
+      "id": 2,
+      "name": "beef1_raw"
+    },
+    {
+      "id": 3,
+      "name": "beef2_cooked"
+    },
+    {
+      "id": 4,
+      "name": "beef2_medium"
+    },
+    {
+      "id": 5,
+      "name": "beef2_raw"
+    },
+    {
+      "id": 6,
+      "name": "chicken1_cooked"
+    },
+    {
+      "id": 7,
+      "name": "chicken1_raw"
+    },
+    {
+      "id": 8,
+      "name": "marshmallow1"
+    },
+    {
+      "id": 9,
+      "name": "mushroom1_cooked"
+    },
+    {
+      "id": 10,
+      "name": "mushroom1_raw"
+    },
+    {
+      "id": 11,
+      "name": "pig1_cooked"
+    },
+    {
+      "id": 12,
+      "name": "pig1_raw"
+    },
+    {
+      "id": 13,
+      "name": "shrimp1_cooked"
+    },
+    {
+      "id": 14,
+      "name": "shrimp1_raw"
+    },
+    {
+      "id": 15,
+      "name": "tianbula1_cooked"
+    },
+    {
+      "id": 16,
+      "name": "tianbula1_raw"
+    },
+    {
+      "id": 17,
+      "name": "zucchini1_cooked"
+    },
+    {
+      "id": 18,
+      "name": "zucchini1_raw"
+    },
+    {
+      "id": 19,
+      "name": "marshmallow1_cooked"
+    },
+    {
+      "id": 20,
+      "name": "marshmallow1_raw"
+    }
+  ],
+  "info": {
+    "year": 2026,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}
